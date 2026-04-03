@@ -1,0 +1,68 @@
+VIDAR WEBSOCKET ANALYSIS — COMPLETE DATA PACKAGE
+==================================================
+
+This package contains captured websocket data from Polymarket BTC 5-minute Up/Down markets.
+Target trader: vidarx (wallet 0x2d8b401d2f0e6937afebf18e19e11ca568a5260a)
+
+FILES:
+
+1. vidar_fills.csv — Every confirmed fill for vidarx from the Data API
+   - timestamp, side (always BUY), outcome (Up/Down), price, size
+
+2. vidar_mutations.csv — Book mutations where the size delta is 50-65 shares (vidar's fingerprint ~58 shares)
+   This is the KEY file. Each row is a price_change event from the websocket where the level
+   changed by approximately vidar's order size. This reveals:
+   - ADD events: vidar posting or replenishing a level
+   - REMOVE events: vidar's order getting filled or canceled
+
+   Cross-reference with vidar_fills.csv:
+   - If REMOVE at price X happens near a vidar fill at price X → that's a fill
+   - If REMOVE at price X with NO corresponding fill → that's a CANCEL
+   - If ADD at price X happens shortly after a REMOVE at price X → that's REPLENISHMENT
+   - If ADD at price X happens while REMOVE at price Y → that's a REPRICE (moved from Y to X)
+
+3. bba_timeline.csv — Best bid/ask updates for both Up and Down outcomes
+   Shows midpoint movement over time. Correlate with mutations to find reprice triggers.
+
+4. all_trades.csv — Every trade print from the websocket (all traders, not just vidar)
+   Shows market activity and flow.
+
+5. rounds_meta.json — Metadata for each captured round
+
+MARKET STRUCTURE:
+- BTC 5-min Up/Down binary options on Polymarket CLOB
+- Slug format: btc-updown-5m-{start_unix}, resolves at start+300s
+- Two outcomes: Up and Down, prices sum to ~$1.00
+- Tick size: 0.001, min order: 5 shares
+
+WHAT TO ANALYZE:
+
+1. REPLENISHMENT BEHAVIOR
+   - After a fill (REMOVE + vidar_fill at same price), does an ADD appear at the same price?
+   - How fast? (measure time between REMOVE and next ADD at same price)
+   - Does he replenish BOTH sides or only one side?
+   - Does replenishment stop at some point? (loser side cutoff?)
+
+2. CANCEL BEHAVIOR
+   - Find REMOVE events with NO corresponding vidar fill → these are cancels
+   - When does he cancel? Correlate with midpoint movement (bba_timeline)
+   - Does he cancel the loser side when mid crosses a threshold?
+   - Does he cancel all at once or level by level?
+
+3. REPRICING
+   - Find sequences: REMOVE at price A, then ADD at price B within 1-2 seconds
+   - What triggers repricing? How much does mid need to move?
+   - Does he reprice both sides or only one?
+
+4. INITIAL LADDER
+   - First batch of ADD events at the start of each round = initial ladder
+   - How many levels per side?
+   - What are the offsets from midpoint?
+   - Are they symmetric?
+
+5. SIDE LEAN
+   - In rounds where mid moves strongly (>10c), compare ADD/REMOVE counts per side
+   - Does the winning side get more ADDs (replenishment)?
+   - Does the losing side get more REMOVEs without ADDs (cancels)?
+
+Give me CONCRETE numbers. I'm trying to replicate his exact strategy in a trading bot.
