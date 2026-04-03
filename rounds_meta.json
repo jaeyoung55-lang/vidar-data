@@ -7,11 +7,14 @@
     "question": "Bitcoin Up or Down - April 2, 11:15PM-11:20PM ET",
     "capture_start": "2026-04-03T03:12:12.753295Z",
     "round_num": 1,
-    "winner": "Up",
     "closed": true,
     "resolved": false,
     "last_up_price": 0.99,
-    "last_dn_price": 0.01
+    "last_dn_price": 0.01,
+    "winner_proxy": "Up",
+    "winner_confirmed": "Up",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775186700",
@@ -21,12 +24,15 @@
     "question": "Bitcoin Up or Down - April 2, 11:25PM-11:30PM ET",
     "capture_start": "2026-04-03T03:21:19.983065Z",
     "round_num": 1,
-    "winner": "Down",
     "capture_end": "2026-04-03T03:30:43.802781Z",
     "closed": true,
     "resolved": false,
     "last_up_price": 0.01,
-    "last_dn_price": 0.99
+    "last_dn_price": 0.99,
+    "winner_proxy": "Down",
+    "winner_confirmed": "Down",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775187300",
@@ -36,12 +42,15 @@
     "question": "Bitcoin Up or Down - April 2, 11:35PM-11:40PM ET",
     "capture_start": "2026-04-03T03:30:43.819740Z",
     "round_num": 2,
-    "winner": "Down",
     "capture_end": "2026-04-03T03:40:44.177734Z",
     "closed": true,
     "resolved": false,
     "last_up_price": 0.01,
-    "last_dn_price": 0.99
+    "last_dn_price": 0.99,
+    "winner_proxy": "Down",
+    "winner_confirmed": "Down",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775187900",
@@ -51,12 +60,15 @@
     "question": "Bitcoin Up or Down - April 2, 11:45PM-11:50PM ET",
     "capture_start": "2026-04-03T03:40:44.196659Z",
     "round_num": 3,
-    "winner": "Down",
     "capture_end": "2026-04-03T03:50:45.975431Z",
     "closed": true,
     "resolved": false,
     "last_up_price": 0.01,
-    "last_dn_price": 0.99
+    "last_dn_price": 0.99,
+    "winner_proxy": "Down",
+    "winner_confirmed": "Down",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775188500",
@@ -66,12 +78,15 @@
     "question": "Bitcoin Up or Down - April 2, 11:55PM-12:00AM ET",
     "capture_start": "2026-04-03T03:50:45.986859Z",
     "round_num": 4,
-    "winner": "Up",
     "capture_end": "2026-04-03T04:00:43.181248Z",
     "closed": true,
     "resolved": false,
     "last_up_price": 0.99,
-    "last_dn_price": 0.01
+    "last_dn_price": 0.01,
+    "winner_proxy": "Up",
+    "winner_confirmed": "Up",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775199900",
@@ -81,12 +96,15 @@
     "question": "Bitcoin Up or Down - April 3, 3:05AM-3:10AM ET",
     "capture_start": "2026-04-03T07:00:46.879419Z",
     "round_num": 1,
-    "winner": "Up",
     "closed": false,
     "resolved": false,
     "last_up_price": 0.99,
     "last_dn_price": 0.01,
-    "capture_end": "2026-04-03T07:10:42.516185Z"
+    "capture_end": "2026-04-03T07:10:42.516185Z",
+    "winner_proxy": "Up",
+    "winner_confirmed": "Up",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775200500",
@@ -96,10 +114,13 @@
     "question": "Bitcoin Up or Down - April 3, 3:15AM-3:20AM ET",
     "capture_start": "2026-04-03T07:10:42.538496Z",
     "round_num": 2,
-    "winner": "Up",
     "capture_end": "2026-04-03T07:20:44.761056Z",
     "last_up_price": 0.99,
-    "last_dn_price": 0.01
+    "last_dn_price": 0.01,
+    "winner_proxy": "Up",
+    "winner_confirmed": "Up",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775201100",
@@ -109,10 +130,13 @@
     "question": "Bitcoin Up or Down - April 3, 3:25AM-3:30AM ET",
     "capture_start": "2026-04-03T07:20:44.774367Z",
     "round_num": 3,
-    "winner": "Up",
     "capture_end": "2026-04-03T07:30:44.153192Z",
     "last_up_price": 0.99,
-    "last_dn_price": 0.01
+    "last_dn_price": 0.01,
+    "winner_proxy": "Up",
+    "winner_confirmed": "Up",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775201700",
@@ -122,10 +146,13 @@
     "question": "Bitcoin Up or Down - April 3, 3:35AM-3:40AM ET",
     "capture_start": "2026-04-03T07:30:44.176013Z",
     "round_num": 4,
-    "winner": "Up",
     "capture_end": "2026-04-03T07:40:41.385750Z",
     "last_up_price": 0.99,
-    "last_dn_price": 0.01
+    "last_dn_price": 0.01,
+    "winner_proxy": "Up",
+    "winner_confirmed": "Up",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775202300",
@@ -135,10 +162,13 @@
     "question": "Bitcoin Up or Down - April 3, 3:45AM-3:50AM ET",
     "capture_start": "2026-04-03T07:40:41.414020Z",
     "round_num": 5,
-    "winner": "Down",
     "capture_end": "2026-04-03T07:50:43.611628Z",
     "last_up_price": 0.01,
-    "last_dn_price": 0.99
+    "last_dn_price": 0.99,
+    "winner_proxy": "Down",
+    "winner_confirmed": "Down",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   },
   {
     "slug": "btc-updown-5m-1775202900",
@@ -148,9 +178,12 @@
     "question": "Bitcoin Up or Down - April 3, 3:55AM-4:00AM ET",
     "capture_start": "2026-04-03T07:50:43.626683Z",
     "round_num": 6,
-    "winner": "Down",
     "capture_end": "2026-04-03T08:00:42.097185Z",
     "last_up_price": 0.01,
-    "last_dn_price": 0.99
+    "last_dn_price": 0.99,
+    "winner_proxy": "Down",
+    "winner_confirmed": "Down",
+    "winner_source": "gamma/events/outcomePrices",
+    "winner_mismatch": false
   }
 ]
