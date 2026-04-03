@@ -1,0 +1,100 @@
+{
+  "experiment_1_timing": {
+    "T-240s": {
+      "fills": 0,
+      "recovery": "0%",
+      "note": "no BBA data available yet"
+    },
+    "T-180s": {
+      "fills": 0,
+      "recovery": "0%",
+      "note": "no BBA data available yet"
+    },
+    "T-120s": {
+      "fills": 32,
+      "recovery": "18%",
+      "pnl": 105
+    },
+    "T-60s": {
+      "fills": 34,
+      "recovery": "19%",
+      "pnl": 125
+    },
+    "T-30s": {
+      "fills": 67,
+      "recovery": "38%",
+      "pnl": 237
+    },
+    "T+5s": {
+      "fills": 36,
+      "recovery": "20%",
+      "pnl": 192
+    }
+  },
+  "experiment_2_width": {
+    "8-levels": {
+      "fills": 64,
+      "recovery": "77%",
+      "pnl": -8
+    },
+    "12-levels": {
+      "fills": 95,
+      "recovery": "114%",
+      "pnl": 287
+    },
+    "16-levels": {
+      "fills": 140,
+      "recovery": "169%",
+      "pnl": 911
+    },
+    "20-levels": {
+      "fills": 176,
+      "recovery": "212%",
+      "pnl": 1322
+    }
+  },
+  "experiment_4_child_size": {
+    "child-58": {
+      "fills": 95,
+      "recovery": "114%",
+      "pnl": 287
+    },
+    "child-29": {
+      "fills": 95,
+      "recovery": "114%",
+      "pnl": 170
+    },
+    "child-14": {
+      "fills": 95,
+      "recovery": "114%",
+      "pnl": 99
+    },
+    "child-10": {
+      "fills": 95,
+      "recovery": "114%",
+      "pnl": 73
+    }
+  },
+  "experiment_5_best_combo": {
+    "T-30s_20L_58c": {
+      "fills": 176,
+      "recovery": "212%",
+      "pnl": 1322
+    },
+    "T-30s_20L_29c": {
+      "fills": 176,
+      "recovery": "212%",
+      "pnl": 858
+    },
+    "T+5s_20L_29c": {
+      "fills": 129,
+      "recovery": "155%",
+      "pnl": 731
+    },
+    "T-60s_20L_29c": {
+      "fills": 81,
+      "recovery": "98%",
+      "pnl": 678
+    }
+  }
+}
